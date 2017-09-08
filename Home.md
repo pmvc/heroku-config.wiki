@@ -33,3 +33,6 @@ location  ~ ^/index.php/ {
    error_log /dev/shm/debug.log debug; 
 }
 ```
+
+### if in location is evil
+https://xwsoul.com/posts/761
