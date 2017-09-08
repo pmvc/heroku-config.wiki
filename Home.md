@@ -34,5 +34,8 @@ location  ~ ^/index.php/ {
 }
 ```
 
-### if in location is evil
+## if in location is evil
 https://xwsoul.com/posts/761
+
+## reset php in location
+try_files @heroku-fcgi @heroku-fcgi;
