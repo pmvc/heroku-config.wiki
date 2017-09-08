@@ -21,3 +21,12 @@ location ~* \.(ico|css|js|gif|jpeg|jpg|png|woff|ttf|otf|svg|woff2|eot)$ {
 
 ## Nginx multiple conditions
 https://gist.github.com/jrom/1760790
+
+## Nginx debug error log
+### Error log level
+* http://nginx.org/en/docs/ngx_core_module.html#error_log
+* debug, info, notice, warn, error, crit, alert, or emerg.
+### Debug with dokku
+location  ~ ^/index.php/ { 
+   error_log /dev/shm/error.log debug; 
+}  
