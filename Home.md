@@ -1,4 +1,8 @@
-Welcome to the heroku-config wiki!
+
+
+# Nginx
+
+## Nginx condition
 
 ```
 location ~* \.(ico|css|js|gif|jpeg|jpg|png|woff|ttf|otf|svg|woff2|eot)$ {
@@ -14,3 +18,6 @@ location ~* \.(ico|css|js|gif|jpeg|jpg|png|woff|ttf|otf|svg|woff2|eot)$ {
         add_header Cache-Control "public";
     }
 ```
+
+## Nginx multiple conditions
+https://gist.github.com/jrom/1760790
