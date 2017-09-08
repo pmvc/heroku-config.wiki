@@ -29,6 +29,6 @@ https://gist.github.com/jrom/1760790
 ### Debug with dokku
 ```
 location  ~ ^/index.php/ { 
-   error_log /dev/shm/error.log debug; 
+   error_log /dev/shm/debug.log debug; 
 }
 ```
