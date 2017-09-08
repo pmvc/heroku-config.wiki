@@ -1,0 +1,1 @@
+https://peihsinsu.gitbooks.io/docker-note-book/content/the-mini-env-of-k8s---minikube.html
