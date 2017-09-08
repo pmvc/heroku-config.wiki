@@ -27,6 +27,8 @@ https://gist.github.com/jrom/1760790
 * http://nginx.org/en/docs/ngx_core_module.html#error_log
 * debug, info, notice, warn, error, crit, alert, or emerg.
 ### Debug with dokku
+```
 location  ~ ^/index.php/ { 
    error_log /dev/shm/error.log debug; 
-}  
+}
+```
