@@ -33,6 +33,9 @@ location  ~ ^/index.php/ {
    error_log /dev/shm/debug.log debug; 
 }
 ```
+## Nginx keep alive
+https://skyao.gitbooks.io/learning-nginx/content/documentation/keep_alive.html
+
 
 ## if in location is evil
 https://xwsoul.com/posts/761
