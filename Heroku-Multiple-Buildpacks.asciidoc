@@ -4,3 +4,6 @@ toc::[]
 
 == Doc
 * https://devcenter.heroku.com/articles/using-multiple-buildpacks-for-an-app
+
+== Heroku Buildpacks list
+* https://devcenter.heroku.com/articles/buildpacks#officially-supported-buildpacks
