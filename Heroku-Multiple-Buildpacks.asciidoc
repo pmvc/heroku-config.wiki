@@ -7,3 +7,10 @@ toc::[]
 
 == Heroku Buildpacks list
 * https://devcenter.heroku.com/articles/buildpacks#officially-supported-buildpacks
+
+== sample
+```
+heroku buildpacks:set heroku/python
+heroku buildpacks:add --index 1 heroku/nodejs
+```
+
