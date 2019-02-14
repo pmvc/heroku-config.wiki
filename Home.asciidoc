@@ -30,6 +30,6 @@ try_files @heroku-fcgi @heroku-fcgi;
 ## @heroku-fcgi
 * https://github.com/heroku/heroku-buildpack-php/blob/master/conf/nginx/heroku.conf.php
 
-## PHP / https in nginx
+## PHP / https in nginx / $_SERVER['HTTPS']
 * https://gist.github.com/DaniilTomilow/95a87823eda19ea9b1e283415dc6bd0d
 
