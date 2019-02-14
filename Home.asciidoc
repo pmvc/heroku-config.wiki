@@ -1,9 +1,11 @@
+:toc:
+:toc-placement!:
+toc::[]
+
 # Heroku
 https://github.com/heroku/heroku-buildpack-php
 
 # Nginx
-
-
 
 ## Nginx debug error log
 ### Error log level
@@ -19,10 +21,10 @@ location  ~ ^/index.php/ {
 https://xwsoul.com/posts/761
 
 
-## Reset php in location (Nginx PHP)
+# Reset php in location (Nginx PHP)
 ```
 try_files @heroku-fcgi @heroku-fcgi;
 ```
-### @heroku-fcgi
+## @heroku-fcgi
 * https://github.com/heroku/heroku-buildpack-php/blob/master/conf/nginx/heroku.conf.php
 
