@@ -19,5 +19,9 @@ location  ~ ^/index.php/ {
 https://xwsoul.com/posts/761
 
 ## reset php in location
+```
 try_files @heroku-fcgi @heroku-fcgi;
+```
+### heroku-fcgi
+* https://github.com/heroku/heroku-buildpack-php/blob/master/conf/nginx/heroku.conf.php
 
