@@ -18,8 +18,8 @@ location  ~ ^/index.php/ {
 }
 ```
 ## if in location is evil
-https://xwsoul.com/posts/761
-
+* https://xwsoul.com/posts/761
+* if will let try_files *invalid*
 
 # Reset php in location (Nginx PHP)
 ```
