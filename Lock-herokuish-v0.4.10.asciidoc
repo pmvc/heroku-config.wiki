@@ -8,9 +8,18 @@ And it is not support php 5.x.
 
 == Github
 * https://github.com/gliderlabs/herokuish/releases/tag/v0.4.10
-
-== Install
+=== Install
 * curl --location --silent https://github.com/gliderlabs/herokuish/archive/v0.4.10.tar.gz | tar -xzC /bin
+
+== Force dokku to use herokuish v0.4.10
+* Set DOKKU_IMAGE environment
+* Doc
+** https://github.com/dokku/dokku/blob/master/docs/configuration/environment-variables.md
+* vim /etc/environment
+** Add follow line
+```
+DOKKU_IMAGE=gliderlabs/herokuish:v0.4.10
+```
 
 == Download php
 * https://lang-php.s3.amazonaws.com/dist-heroku-16-stable/php-min-7.3.6.tar.gz
