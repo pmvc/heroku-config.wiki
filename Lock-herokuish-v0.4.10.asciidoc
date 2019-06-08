@@ -13,4 +13,4 @@ And it is not support php 5.x.
 * curl --location --silent https://github.com/gliderlabs/herokuish/archive/v0.4.10.tar.gz | tar -xzC /bin
 
 == Download php
-* https://lang-php.s3.amazonaws.com/dist--heroku-16-stable/php-min-7.3.6.tar.gz
+* https://lang-php.s3.amazonaws.com/dist-heroku-16-stable/php-min-7.3.6.tar.gz
