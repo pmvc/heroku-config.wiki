@@ -2,7 +2,12 @@
 :toc-placement!:
 toc::[]
 
+== What is it?
+Because next version v0.5.0 is force to use Heroku:18,
+And it is not support php 5.x.
+
 == Github
 * https://github.com/gliderlabs/herokuish/releases/tag/v0.4.10
 
 == Install
+* curl --location --silent https://github.com/gliderlabs/herokuish/archive/v0.4.10.tar.gz | tar -xzC /bin
