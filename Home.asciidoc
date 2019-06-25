@@ -32,4 +32,5 @@ try_files @heroku-fcgi @heroku-fcgi;
 
 ## PHP / https in nginx / $_SERVER['HTTPS']
 * https://gist.github.com/DaniilTomilow/95a87823eda19ea9b1e283415dc6bd0d
+* https://github.com/pmvc/heroku-config/blob/master/nginx_app.conf#L89-L94
 
