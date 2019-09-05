@@ -4,3 +4,6 @@ toc::[]
 
 == Nginx Config
 https://nginxconfig.io/
+
+== Nginx ssl upstream example
+https://gist.github.com/WhisperingChaos/033699f3b8d0df89ac50ab185b8628b4
